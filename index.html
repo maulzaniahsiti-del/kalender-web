@@ -1,0 +1,2419 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalender Event Bali | Desember 2026 – Desember 2027</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        exo: {
+                            primary: '#3B0944',   /* Warna Utama Logo EXO drinks */
+                            dark: '#26052D',      /* Ungu Gelap Header & Hover */
+                            medium: '#52115E',    /* Ungu Aksen Sedang */
+                            light: '#7A2E8E',     /* Ungu Terang */
+                            tint: '#F7F1F9',      /* Latar Belakang Lembut */
+                            soft: '#EFE2F3',      /* Border & Badge Lembut */
+                            muted: '#E0C6E8',     /* Aksen Garis */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Pola Geometris Ornamen Ungu Khas EXO drinks */
+        .exo-pattern {
+            background-color: #3B0944;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1.5px, transparent 1.5px),
+                              radial-gradient(rgba(239, 226, 243, 0.06) 1.5px, #3B0944 1.5px);
+            background-size: 34px 34px;
+            background-position: 0 0, 17px 17px;
+        }
+
+        /* Custom Scrollbar untuk Filter Horizontal di Mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Transisi Halus Kartu */
+        .event-card {
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .event-card:hover {
+            transform: translateY(-4px);
+            border-color: #3B0944;
+        }
+
+        /* Pengaturan Cetak / Print A4-Ready */
+        @media print {
+            body {
+                background: white !important;
+                color: #26042D !important;
+                font-size: 11pt;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-only {
+                display: block !important;
+            }
+            .exo-pattern {
+                background: #3B0944 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl {
+                box-shadow: none !important;
+            }
+            table {
+                width: 100% !important;
+                border-collapse: collapse !important;
+            }
+            th, td {
+                border: 1px solid #E0C6E8 !important;
+                padding: 6px 8px !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-exo-tint text-slate-800 antialiased selection:bg-exo-soft selection:text-exo-primary">
+
+    <!-- Toast Notification (Pengganti alert()) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none no-print">
+        <div class="bg-exo-dark text-white px-4 py-3 rounded-xl shadow-2xl border border-exo-light/40 flex items-center gap-3 text-sm font-medium">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-exo-muted shrink-0"></i>
+            <span id="toast-message">Berhasil disalin ke clipboard!</span>
+        </div>
+    </div>
+
+    <!-- HERO SECTION DENGAN LOGO EXO DRINKS -->
+    <header class="exo-pattern text-white relative overflow-hidden border-b-4 border-exo-medium">
+        <!-- Dekorasi Ornamen Sudut SVG -->
+        <svg class="absolute -bottom-10 -right-10 w-80 h-80 text-white/5 pointer-events-none" viewBox="0 0 200 200" fill="currentColor">
+            <path d="M100,0 C120,40 160,80 200,100 C160,120 120,160 100,200 C80,160 40,120 0,100 C40,80 80,40 100,0 Z"/>
+            <circle cx="100" cy="100" r="35" fill="none" stroke="currentColor" stroke-width="4"/>
+            <circle cx="100" cy="100" r="65" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6"/>
+        </svg>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12 relative z-10">
+            <!-- Top Brand Bar: Logo EXO drinks dalam wadah putih bersih -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-6 border-b border-white/15">
+                <div class="flex items-center gap-3.5">
+                    <div class="bg-white px-4 py-2 rounded-2xl shadow-lg border border-exo-muted/50 flex items-center justify-center">
+                        <!-- Rekreasi SVG Presisi Logo EXO drinks (#3B0944) -->
+                        <svg class="h-11 sm:h-12 w-auto" viewBox="0 0 275 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo EXO drinks">
+                            <!-- Huruf E (Gaya Stencil/Art-Deco Tebal) -->
+                            <path d="M12 20H54V24H27V40H48V43.5H27V60H55V64H12V20Z" fill="#3B0944"/>
+                            <!-- Huruf X -->
+                            <path d="M62 20H78L88 37L98 20H111L94 42L113 64H97L86 46L75 64H61L80 42L62 20Z" fill="#3B0944"/>
+                            <!-- Huruf O (Setengah kiri penuh #3B0944, setengah kanan garis tipis) -->
+                            <circle cx="141" cy="42" r="21.5" stroke="#3B0944" stroke-width="2.5"/>
+                            <path d="M141 20.5C129.126 20.5 119.5 30.1259 119.5 42C119.5 53.8741 129.126 63.5 141 63.5V20.5Z" fill="#3B0944"/>
+
+                            <!-- Teks 'drinks' di bawah EXO -->
+                            <!-- d -->
+                            <path d="M31 65H37V98H31V94.5C29.2 97 26.5 98.5 23 98.5C16.5 98.5 12 93.2 12 85.8C12 78.4 16.5 73 23 73C26.5 73 29.2 74.5 31 77V65ZM24.5 77.5C20.5 77.5 18 80.8 18 85.8C18 90.8 20.5 94 24.5 94C28.5 94 31 90.8 31 85.8C31 80.8 28.5 77.5 24.5 77.5Z" fill="#3B0944"/>
+                            <!-- R (kapital kecil bergaya) -->
+                            <path d="M43 73.5H54.5C60.5 73.5 64 76.5 64 81.2C64 84.8 61.8 87.3 58.2 88.2L65 98H58L52 88.8H49V98H43V73.5ZM49 78V84.5H53.8C56.6 84.5 58.2 83.3 58.2 81.2C58.2 79.1 56.6 78 53.8 78H49Z" fill="#3B0944"/>
+                            <!-- i -->
+                            <circle cx="72" cy="67.5" r="3.2" fill="#3B0944"/>
+                            <rect x="69" y="73.5" width="6" height="24.5" fill="#3B0944"/>
+                            <!-- N (kapital kecil bergaya) -->
+                            <path d="M81 73.5H87L98 89V73.5H103.5V98H98L86.5 82V98H81V73.5Z" fill="#3B0944"/>
+                            <!-- k -->
+                            <path d="M110 65H116V84L126 73.5H133L122 84.5L134 98H126.5L116 86V98H110V65Z" fill="#3B0944"/>
+                            <!-- s -->
+                            <path d="M146.5 73C151.5 73 155 75.2 155.5 79H149.8C149.4 77.5 148.2 76.7 146.3 76.7C144.4 76.7 143.2 77.6 143.2 79C143.2 80.4 144.6 81.1 147.5 81.8C152.5 83 156 84.8 156 89.8C156 95.2 151.8 98.5 145.8 98.5C139.8 98.5 136 95.6 135.6 91.2H141.5C141.9 93.1 143.5 94.3 146 94.3C148.4 94.3 149.9 93.2 149.9 91.5C149.9 89.9 148.5 89.1 145.4 88.3C140.5 87.1 137.2 85.3 137.2 80.4C137.2 75.7 141.1 73 146.5 73Z" fill="#3B0944"/>
+
+                            <!-- Ilustrasi Gelas Minuman Bertutup Kubah, Sedotan & Cipratan di Kanan -->
+                            <g transform="translate(168, 8)">
+                                <!-- Sedotan bengkok -->
+                                <path d="M14 9L31 6L35 23" stroke="#3B0944" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <!-- Tutup Kubah (Dome Lid) terangkat miring -->
+                                <path d="M13 37C16 24 27 18 39 20C50 22 57 30 58 41L13 37Z" stroke="#3B0944" stroke-width="3.2" stroke-linejoin="round" fill="white"/>
+                                <path d="M13 37L58 41" stroke="#3B0944" stroke-width="3.5" stroke-linecap="round"/>
+
+                                <!-- Bibir Gelas & Cipratan Cairan -->
+                                <path d="M10 47L63 54C68 55 73 61 71 71C70 64 66 60 61 59L51 87C48 95 40 99 31 97L19 95C10 93 5 85 7 76L12 52" stroke="#3B0944" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M9 47C9 45.5 11 44.5 13 45L61 52C63 52.5 64 54 63.5 55.5L9 47Z" fill="#3B0944"/>
+
+                                <!-- Isi Minuman Bergelombang & Gelembung di Dalam Gelas -->
+                                <path d="M14 68C20 65 25 72 32 71C39 70 43 63 51 64L46 84C44 90 38 93 31 92L21 90C14 88.5 10 83 12 76L14 68Z" fill="#3B0944"/>
+                                <!-- Gelembung Putih -->
+                                <circle cx="22" cy="77" r="3.2" fill="white"/>
+                                <circle cx="31" cy="73" r="1.8" fill="white"/>
+                                <circle cx="29" cy="82" r="1.4" fill="white"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="hidden sm:block">
+                        <div class="text-xs font-bold uppercase tracking-widest text-exo-muted">Official Event Guide</div>
+                        <div class="text-sm font-semibold text-white">Kalender Pariwisata & Budaya Bali</div>
+                    </div>
+                </div>
+
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-exo-soft text-xs font-semibold tracking-wide">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-exo-muted"></i>
+                    <span>KURASI RESMI • DES 2026 – DES 2027</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                <div class="max-w-3xl">
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
+                        Kalender Event & Tradisi <span class="text-exo-muted underline decoration-exo-light/60 decoration-2 underline-offset-8">Pulau Bali</span>
+                    </h1>
+                    <p class="mt-3 text-exo-soft/90 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl">
+                        Panduan lengkap jadwal festival budaya, konser musik, ajang olahraga internasional, hingga hari raya sakral Hindu Bali mulai <strong class="text-white">Desember 2026 hingga Desember 2027</strong>.
+                    </p>
+                </div>
+
+                <!-- Statistik Ringkas & Tombol Cetak -->
+                <div class="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end gap-3 shrink-0 no-print">
+                    <div class="grid grid-cols-3 gap-2.5 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-3.5 text-center w-full sm:w-auto">
+                        <div class="px-2">
+                            <div id="stat-total" class="text-xl sm:text-2xl font-bold text-white">37</div>
+                            <div class="text-[11px] text-exo-muted uppercase tracking-wider">Total Agenda</div>
+                        </div>
+                        <div class="px-2 border-x border-white/15">
+                            <div id="stat-custom" class="text-xl sm:text-2xl font-bold text-white">0</div>
+                            <div class="text-[11px] text-exo-muted uppercase tracking-wider">Custom / Edit</div>
+                        </div>
+                        <div class="px-2">
+                            <div class="text-xl sm:text-2xl font-bold text-exo-soft">2</div>
+                            <div class="text-[11px] text-exo-muted uppercase tracking-wider">Info Tutup</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+                        <button onclick="openFormModal()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-exo-medium hover:bg-exo-light border border-white/30 text-white font-bold text-sm shadow-lg transition cursor-pointer flex-1 sm:flex-initial">
+                            <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                            <span>+ Tambah Event</span>
+                        </button>
+                        <button onclick="handlePrintSchedule()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-exo-soft text-exo-primary font-bold text-sm shadow-lg transition cursor-pointer flex-1 sm:flex-initial">
+                            <i data-lucide="printer" class="w-4 h-4"></i>
+                            <span>Cetak A4</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER PERINGATAN OPERASIONAL & HARI PENTING (MONOKROMATIK UNGU EXO) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-20">
+        <div class="bg-white rounded-2xl shadow-lg border border-exo-muted p-4 sm:p-5">
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-exo-primary mb-3">
+                <i data-lucide="alert-triangle" class="w-4 h-4 text-exo-medium"></i>
+                <span>Catatan Operasional & Hari Raya Penting (Wajib Diperhatikan Wisatawan)</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <!-- Alert 1: Nyepi -->
+                <div onclick="quickFilterHighlight('nyepi')" class="cursor-pointer group rounded-xl bg-exo-primary text-white hover:bg-exo-dark border border-exo-primary p-3.5 transition flex items-start gap-3 shadow-sm">
+                    <div class="p-2 rounded-lg bg-white/15 text-white shrink-0 mt-0.5">
+                        <i data-lucide="shield-alert" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-exo-muted">Senin, 8 Maret 2027</span>
+                            <span class="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-white text-exo-primary">Tutup Total</span>
+                        </div>
+                        <h3 class="font-bold text-white text-sm mt-0.5">Hari Suci Nyepi (Saka 1949)</h3>
+                        <p class="text-xs text-exo-soft/90 mt-0.5 leading-snug">Bandara Ngurah Rai, pelabuhan & seluruh jalan ditutup total 24 jam.</p>
+                    </div>
+                </div>
+
+                <!-- Alert 2: Galungan & Kuningan -->
+                <div onclick="quickFilterHighlight('galungan')" class="cursor-pointer group rounded-xl bg-exo-tint hover:bg-exo-soft/80 border border-exo-muted p-3.5 transition flex items-start gap-3">
+                    <div class="p-2 rounded-lg bg-exo-primary text-white shrink-0 mt-0.5">
+                        <i data-lucide="sun" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-exo-primary">Januari & Agustus 2027</span>
+                            <span class="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-exo-soft text-exo-primary border border-exo-muted">2 Siklus</span>
+                        </div>
+                        <h3 class="font-bold text-exo-dark text-sm mt-0.5 group-hover:text-exo-primary">Galungan & Kuningan</h3>
+                        <p class="text-xs text-slate-600 mt-0.5 leading-snug">Siklus I (13 & 23 Jan) dan Siklus II (11 & 21 Agu). Penjor menghiasi seluruh jalan Bali.</p>
+                    </div>
+                </div>
+
+                <!-- Alert 3: Nyepi Segara -->
+                <div onclick="quickFilterHighlight('segara')" class="cursor-pointer group rounded-xl bg-exo-tint hover:bg-exo-soft/80 border border-exo-muted p-3.5 transition flex items-start gap-3">
+                    <div class="p-2 rounded-lg bg-exo-medium text-white shrink-0 mt-0.5">
+                        <i data-lucide="anchor" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-exo-primary">Rabu, 15 September 2027</span>
+                            <span class="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-exo-primary text-white">Laut Tutup</span>
+                        </div>
+                        <h3 class="font-bold text-exo-dark text-sm mt-0.5 group-hover:text-exo-primary">Nyepi Segara Nusa Penida</h3>
+                        <p class="text-xs text-slate-600 mt-0.5 leading-snug">Penutupan total penyeberangan laut & aktivitas bahari Nusa Penida, Lembongan & Ceningan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTROL FILTER, PENCARIAN & VIEW SWITCHER -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 no-print">
+        <div class="bg-white rounded-2xl shadow-sm border border-exo-muted/70 p-4 sm:p-5 space-y-4">
+            
+            <!-- Toolbar Manajemen Event Mandiri (CRUD, Mode Edit, Backup JSON) -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-3.5 border-b border-exo-soft">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="openFormModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-exo-primary hover:bg-exo-dark text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+                        <i data-lucide="calendar-plus" class="w-4 h-4 text-exo-muted"></i>
+                        <span>+ Tambah Event</span>
+                    </button>
+
+                    <button id="btn-toggle-edit-mode" onclick="toggleEditMode()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-exo-muted bg-exo-tint hover:bg-exo-soft text-exo-primary text-xs sm:text-sm font-bold transition cursor-pointer">
+                        <i data-lucide="pencil" class="w-4 h-4"></i>
+                        <span id="edit-mode-label">Mode Edit: Nonaktif</span>
+                    </button>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="exportEventsJSON()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-exo-muted bg-white hover:bg-exo-tint text-exo-dark text-xs font-semibold transition cursor-pointer" title="Unduh backup data kalender dalam format JSON">
+                        <i data-lucide="download" class="w-3.5 h-3.5 text-exo-primary"></i>
+                        <span>Ekspor JSON</span>
+                    </button>
+
+                    <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-exo-muted bg-white hover:bg-exo-tint text-exo-dark text-xs font-semibold transition cursor-pointer" title="Unggah file backup JSON">
+                        <i data-lucide="upload" class="w-3.5 h-3.5 text-exo-primary"></i>
+                        <span>Impor JSON</span>
+                        <input type="file" id="import-json-input" accept=".json,application/json" class="hidden" onchange="importEventsJSON(event)">
+                    </label>
+
+                    <button onclick="openConfirmModal('reset')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-exo-muted bg-exo-tint hover:bg-exo-soft text-exo-medium text-xs font-semibold transition cursor-pointer" title="Kembalikan semua jadwal ke data bawaan awal">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                        <span>Reset Default</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Baris 1: Search Bar, Dropdown Lokasi, & View Switcher -->
+            <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+                <!-- Search Input -->
+                <div class="relative flex-1">
+                    <i data-lucide="search" class="w-4 h-4 text-exo-medium absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        placeholder="Cari nama event, artis, tradisi, atau lokasi (mis. Ubud, GWK, Ogoh-ogoh, Tulus)..." 
+                        class="w-full pl-10 pr-10 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary text-sm transition"
+                    >
+                    <button id="clear-search" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-exo-primary p-1">
+                        <i data-lucide="x" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- Filter Wilayah & View Mode -->
+                <div class="flex flex-wrap sm:flex-nowrap items-center gap-2.5">
+                    <!-- Region Select -->
+                    <div class="relative flex-1 sm:flex-initial">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-exo-primary absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                        <select id="region-filter" class="w-full sm:w-56 pl-9 pr-8 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/60 hover:bg-exo-soft/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary text-sm font-medium text-exo-dark appearance-none cursor-pointer">
+                            <option value="all">Semua Wilayah Bali</option>
+                            <option value="denpasar">Denpasar & Sanur</option>
+                            <option value="badung">Badung (Nusa Dua, Kuta, Canggu)</option>
+                            <option value="gianyar">Gianyar & Ubud</option>
+                            <option value="tabanan">Tabanan & Bedugul</option>
+                            <option value="klungkung">Klungkung & Nusa Penida</option>
+                            <option value="karangasem">Karangasem</option>
+                            <option value="bangli">Bangli & Kintamani</option>
+                            <option value="buleleng">Buleleng (Bali Utara)</option>
+                            <option value="seluruh-bali">Seluruh Bali & Kepulauan</option>
+                        </select>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-exo-medium absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                    </div>
+
+                    <!-- View Switcher -->
+                    <div class="inline-flex p-1 rounded-xl bg-exo-tint border border-exo-muted shrink-0">
+                        <button id="btn-view-grid" onclick="setViewMode('grid')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-exo-primary text-white shadow-sm transition cursor-pointer">
+                            <i data-lucide="layout-grid" class="w-4 h-4"></i>
+                            <span>Kartu</span>
+                        </button>
+                        <button id="btn-view-table" onclick="setViewMode('table')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-exo-dark/70 hover:text-exo-primary transition cursor-pointer">
+                            <i data-lucide="table" class="w-4 h-4"></i>
+                            <span>Tabel Jadwal</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Baris 2: Filter Periode / Kuartal -->
+            <div class="pt-2 border-t border-exo-soft">
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="period-filters">
+                    <span class="text-xs font-bold text-exo-medium uppercase tracking-wider mr-1 shrink-0">Periode:</span>
+                    <button data-period="all" class="period-btn active px-3.5 py-1.5 rounded-full text-xs font-semibold bg-exo-primary text-white shadow-sm transition shrink-0 cursor-pointer">Semua Periode</button>
+                    <button data-period="des-2026" class="period-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Desember 2026</button>
+                    <button data-period="q1-2027" class="period-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Jan – Mar 2027</button>
+                    <button data-period="q2-2027" class="period-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Apr – Jun 2027</button>
+                    <button data-period="q3-2027" class="period-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Jul – Sep 2027</button>
+                    <button data-period="q4-2027" class="period-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Okt – Des 2027</button>
+                </div>
+            </div>
+
+            <!-- Baris 3: Filter Kategori -->
+            <div class="flex items-center justify-between gap-2 flex-wrap pt-2 border-t border-exo-soft">
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="category-filters">
+                    <span class="text-xs font-bold text-exo-medium uppercase tracking-wider mr-1 shrink-0">Kategori:</span>
+                    <button data-category="all" class="cat-btn active px-3 py-1.5 rounded-lg text-xs font-semibold bg-exo-medium text-white shadow-sm transition shrink-0 cursor-pointer">Semua Kategori</button>
+                    <button data-category="budaya" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Festival Budaya & Seni</button>
+                    <button data-category="musik" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Konser & Musik</button>
+                    <button data-category="sakral" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Hari Raya & Tradisi Sakral</button>
+                    <button data-category="olahraga-kuliner" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Olahraga, Kuliner & Film</button>
+                    <button data-category="internal" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-exo-tint text-exo-dark hover:bg-exo-soft transition shrink-0 cursor-pointer">Event Internal & Promo</button>
+                </div>
+
+                <div class="text-xs text-slate-600 font-medium ml-auto">
+                    Menampilkan <span id="result-count" class="font-bold text-exo-primary">0</span> event
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTEN UTAMA (GRID VIEW / TABLE VIEW) -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        
+        <!-- Empty State -->
+        <div id="empty-state" class="hidden bg-white rounded-2xl border border-exo-muted p-12 text-center my-4">
+            <div class="w-14 h-14 rounded-full bg-exo-soft text-exo-primary flex items-center justify-center mx-auto mb-4">
+                <i data-lucide="calendar-x" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-lg font-bold text-exo-dark">Tidak ada event yang sesuai filter</h3>
+            <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">Coba ubah kata kunci pencarian atau atur ulang filter periode, wilayah, dan kategori.</p>
+            <button onclick="resetAllFilters()" class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-exo-primary text-white text-sm font-semibold hover:bg-exo-dark transition cursor-pointer">
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                <span>Reset Semua Filter</span>
+            </button>
+        </div>
+
+        <!-- CARD GRID CONTAINER -->
+        <div id="grid-container" class="space-y-10">
+            <!-- Diisi dinamis oleh JavaScript -->
+        </div>
+
+        <!-- COMPACT TABLE CONTAINER -->
+        <div id="table-container" class="hidden bg-white rounded-2xl shadow-sm border border-exo-muted overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-exo-primary text-white text-xs uppercase tracking-wider">
+                            <th class="py-3.5 px-4 font-semibold w-40">Tanggal</th>
+                            <th class="py-3.5 px-4 font-semibold w-32">Hari</th>
+                            <th class="py-3.5 px-4 font-semibold">Nama Event / Hari Raya</th>
+                            <th class="py-3.5 px-4 font-semibold w-56">Lokasi</th>
+                            <th class="py-3.5 px-4 font-semibold">Kategori & Keterangan</th>
+                            <th class="py-3.5 px-4 font-semibold text-center w-24 no-print">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body" class="divide-y divide-exo-soft text-sm">
+                        <!-- Diisi dinamis oleh JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- CATATAN PENTING FOOTER INFO -->
+        <div class="mt-10 bg-white rounded-2xl border border-exo-muted p-5 sm:p-6 shadow-sm">
+            <h3 class="font-serif text-lg font-bold text-exo-primary flex items-center gap-2">
+                <i data-lucide="info" class="w-5 h-5 text-exo-medium"></i>
+                <span>Catatan Penting Perencanaan Perjalanan & Event</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 text-sm text-slate-600 leading-relaxed">
+                <div class="p-4 rounded-xl bg-exo-tint border border-exo-soft">
+                    <div class="font-bold text-exo-dark mb-1 flex items-center gap-2">
+                        <i data-lucide="music" class="w-4 h-4 text-exo-primary"></i>
+                        <span>Konser Komersial & Beach Club 2027</span>
+                    </div>
+                    <p>Jadwal konser musisi nasional maupun internasional (seperti tur artis di Atlas Beach Club, Savaya, Café del Mar, atau Lapangan Niti Mandala Renon) umumnya baru diumumkan promotor <strong class="text-exo-primary">1 hingga 3 bulan sebelum hari-H</strong> melalui akun media sosial resmi masing-masing.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-exo-tint border border-exo-soft">
+                    <div class="font-bold text-exo-dark mb-1 flex items-center gap-2">
+                        <i data-lucide="compass" class="w-4 h-4 text-exo-primary"></i>
+                        <span>Hari Raya & Penutupan Operasional</span>
+                    </div>
+                    <p>Pada <strong class="text-exo-primary">Senin, 8 Maret 2027 (Hari Suci Nyepi)</strong> seluruh pulau Bali tutup total selama 24 jam. Pada <strong class="text-exo-primary">Rabu, 15 September 2027 (Nyepi Segara)</strong> seluruh jalur penyeberangan laut dari/ke Nusa Penida, Lembongan, dan Ceningan ditutup sementara.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER DENGAN BRANDING EXO DRINKS -->
+    <footer class="bg-exo-dark text-exo-muted border-t border-exo-medium mt-12 py-8 no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div class="flex items-center gap-3">
+                <div class="bg-white px-2.5 py-1 rounded-lg">
+                    <span class="font-extrabold tracking-tight text-exo-primary text-sm">EXO <span class="font-semibold">drinks</span></span>
+                </div>
+                <span class="font-semibold text-white">Kalender Event Bali (Des 2026 – Des 2027)</span>
+            </div>
+            <p class="text-center sm:text-right text-exo-soft/80">Dikurasi berdasarkan kalender resmi pemerintah daerah, kalender saka Bali, & rilis promotor.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL DETAIL EVENT -->
+    <div id="event-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-exo-dark/75 backdrop-blur-sm no-print" onclick="closeModalOnBackdrop(event)">
+        <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl border border-exo-muted overflow-hidden transform transition-all animate-fadeIn">
+            <!-- Modal Header -->
+            <div id="modal-header-bg" class="exo-pattern p-6 text-white relative">
+                <button onclick="closeEventModal()" class="absolute top-4 right-4 p-2 rounded-full bg-white/15 hover:bg-white/25 text-white transition cursor-pointer" aria-label="Tutup">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                    <span id="modal-category-badge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-white text-exo-primary">Kategori</span>
+                    <span id="modal-status-badge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-white/15 border border-white/25 text-white">Terjadwal</span>
+                    <span id="modal-alert-badge" class="hidden px-2.5 py-1 rounded-full text-xs font-bold bg-exo-medium border border-white/30 text-white">Peringatan Operasional</span>
+                    <span id="modal-custom-badge" class="hidden px-2.5 py-1 rounded-full text-xs font-bold bg-exo-soft text-exo-primary">Custom / Diedit</span>
+                </div>
+                <h2 id="modal-title" class="font-serif text-2xl font-bold leading-snug text-white pr-8">Nama Event</h2>
+                <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-sm text-exo-soft">
+                    <div class="flex items-center gap-1.5">
+                        <i data-lucide="calendar" class="w-4 h-4 text-exo-muted"></i>
+                        <span id="modal-date">Tanggal</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <i data-lucide="clock" class="w-4 h-4 text-exo-muted"></i>
+                        <span id="modal-day">Hari</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 space-y-4 max-h-[75vh] overflow-y-auto">
+                <div class="flex items-start gap-3 p-3.5 rounded-xl bg-exo-tint border border-exo-soft">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-exo-primary shrink-0 mt-0.5"></i>
+                    <div>
+                        <div class="text-xs font-semibold text-exo-medium uppercase">Lokasi Pelaksanaan</div>
+                        <div id="modal-location" class="text-sm font-bold text-exo-dark mt-0.5">Lokasi</div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="text-xs font-semibold text-exo-medium uppercase mb-1">Deskripsi & Info Update</div>
+                    <p id="modal-desc" class="text-sm text-slate-700 leading-relaxed">Deskripsi lengkap event.</p>
+                </div>
+
+                <div id="modal-source-box" class="hidden text-xs text-slate-600 bg-exo-tint/60 px-3.5 py-2.5 rounded-xl border border-exo-soft">
+                    <span class="font-bold text-exo-primary">Sumber / Catatan: </span>
+                    <span id="modal-source"></span>
+                </div>
+
+                <div id="modal-tips-box" class="p-3.5 rounded-xl bg-exo-soft/60 border border-exo-muted text-xs text-exo-dark flex items-start gap-2.5">
+                    <i data-lucide="lightbulb" class="w-4 h-4 text-exo-primary shrink-0 mt-0.5"></i>
+                    <div>
+                        <span class="font-bold">Tips Pengunjung & Lalu Lintas: </span>
+                        <span id="modal-tips">Tips perjalanan.</span>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="pt-3 border-t border-exo-soft flex flex-col sm:flex-row flex-wrap gap-2">
+                    <a id="modal-gcal-link" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-exo-primary hover:bg-exo-dark text-white text-sm font-semibold shadow-sm transition">
+                        <i data-lucide="calendar-plus" class="w-4 h-4 text-exo-muted"></i>
+                        <span>Google Calendar</span>
+                    </a>
+                    <button onclick="editCurrentFromDetail()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-exo-soft hover:bg-exo-muted text-exo-primary text-sm font-bold transition cursor-pointer">
+                        <i data-lucide="pencil" class="w-4 h-4"></i>
+                        <span>Edit</span>
+                    </button>
+                    <button onclick="deleteCurrentFromDetail()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-exo-muted hover:bg-exo-tint text-exo-medium text-sm font-semibold transition cursor-pointer">
+                        <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        <span>Hapus</span>
+                    </button>
+                    <button id="modal-copy-btn" onclick="copyCurrentEvent()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-exo-muted hover:bg-exo-tint text-exo-primary text-sm font-semibold transition cursor-pointer">
+                        <i data-lucide="copy" class="w-4 h-4"></i>
+                        <span>Salin</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL FORMULIR TAMBAH / EDIT EVENT -->
+    <div id="form-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-exo-dark/75 backdrop-blur-sm no-print" onclick="closeFormModalOnBackdrop(event)">
+        <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-exo-muted overflow-hidden flex flex-col max-h-[92vh]">
+            <!-- Header Form -->
+            <div class="exo-pattern px-6 py-4 text-white flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <div class="p-2 rounded-xl bg-white/15">
+                        <i data-lucide="calendar-plus" class="w-5 h-5 text-exo-muted"></i>
+                    </div>
+                    <div>
+                        <h2 id="form-modal-title" class="font-serif text-xl font-bold text-white">Tambah Event Baru</h2>
+                        <p class="text-xs text-exo-soft/85">Simpan jadwal kustom ke kalender EXO drinks Bali</p>
+                    </div>
+                </div>
+                <button onclick="closeFormModal()" class="p-2 rounded-full bg-white/15 hover:bg-white/25 text-white transition cursor-pointer" aria-label="Tutup Formulir">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Body Form -->
+            <form id="event-form" onsubmit="saveEventForm(event)" class="p-6 overflow-y-auto space-y-4 text-sm">
+                <input type="hidden" id="form-event-id">
+
+                <!-- Nama Event -->
+                <div>
+                    <label for="form-title" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Nama Event <span class="text-exo-medium">*</span></label>
+                    <input type="text" id="form-title" required placeholder="Contoh: EXO Drinks Pop-Up Booth @ Beachwalk Kuta" class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                </div>
+
+                <!-- Baris 2: Periode & Status -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="form-period" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Periode Kuartal <span class="text-exo-medium">*</span></label>
+                        <select id="form-period" required class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                            <option value="des-2026">Desember 2026 (Akhir Tahun & Nataru)</option>
+                            <option value="q1-2027">Januari – Maret 2027</option>
+                            <option value="q2-2027">April – Juni 2027</option>
+                            <option value="q3-2027">Juli – September 2027</option>
+                            <option value="q4-2027">Oktober – Desember 2027</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="form-status" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Status Jadwal</label>
+                        <select id="form-status" class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                            <option value="Custom">Custom</option>
+                            <option value="Terkonfirmasi">Terkonfirmasi</option>
+                            <option value="Terjadwal">Terjadwal</option>
+                            <option value="Estimasi">Estimasi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Baris 3: Tanggal Tampilan & Hari -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="form-date-display" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Tanggal Tampilan <span class="text-exo-medium">*</span></label>
+                        <input type="text" id="form-date-display" required placeholder="Misal: 15 Jan 2027 atau 10–12 Feb 2027" class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                    </div>
+                    <div>
+                        <label for="form-day" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Hari <span class="text-exo-medium">*</span></label>
+                        <input type="text" id="form-day" required placeholder="Misal: Jumat atau Jumat–Minggu" class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                    </div>
+                </div>
+
+                <!-- Baris 4: Tanggal Mulai & Selesai Google Calendar -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 p-3.5 rounded-xl bg-exo-tint border border-exo-soft">
+                    <div>
+                        <label for="form-gcal-start" class="block text-xs font-bold text-exo-dark mb-1">Tanggal Mulai Google Calendar</label>
+                        <input type="date" id="form-gcal-start" class="w-full px-3 py-2 rounded-lg border border-exo-muted bg-white focus:outline-none focus:border-exo-primary text-xs">
+                    </div>
+                    <div>
+                        <label for="form-gcal-end" class="block text-xs font-bold text-exo-dark mb-1">Tanggal Selesai Google Calendar</label>
+                        <input type="date" id="form-gcal-end" class="w-full px-3 py-2 rounded-lg border border-exo-muted bg-white focus:outline-none focus:border-exo-primary text-xs">
+                    </div>
+                </div>
+
+                <!-- Baris 5: Kategori & Wilayah -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="form-category" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Kategori <span class="text-exo-medium">*</span></label>
+                        <select id="form-category" required class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                            <option value="internal">Event Internal & Promo</option>
+                            <option value="budaya">Festival Budaya & Seni</option>
+                            <option value="musik">Konser & Musik</option>
+                            <option value="sakral">Hari Raya & Tradisi Sakral</option>
+                            <option value="olahraga-kuliner">Olahraga, Kuliner & Film</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="form-region" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Wilayah Kabupaten/Kota <span class="text-exo-medium">*</span></label>
+                        <select id="form-region" required class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                            <option value="denpasar">Denpasar & Sanur</option>
+                            <option value="badung">Badung (Nusa Dua, Kuta, Canggu)</option>
+                            <option value="gianyar">Gianyar & Ubud</option>
+                            <option value="tabanan">Tabanan & Bedugul</option>
+                            <option value="klungkung">Klungkung & Nusa Penida</option>
+                            <option value="karangasem">Karangasem</option>
+                            <option value="bangli">Bangli & Kintamani</option>
+                            <option value="buleleng">Buleleng (Bali Utara)</option>
+                            <option value="seluruh-bali">Seluruh Bali & Kepulauan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Lokasi Lengkap -->
+                <div>
+                    <label for="form-location" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Lokasi Lengkap <span class="text-exo-medium">*</span></label>
+                    <input type="text" id="form-location" required placeholder="Misal: Beachwalk Shopping Center, Kuta, Badung" class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                </div>
+
+                <!-- Deskripsi Lengkap -->
+                <div>
+                    <label for="form-desc" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Deskripsi Lengkap <span class="text-exo-medium">*</span></label>
+                    <textarea id="form-desc" rows="3" required placeholder="Tuliskan detail acara, pengisi acara, promo minuman, atau keterangan jadwal..." class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary"></textarea>
+                </div>
+
+                <!-- Sumber & Tips Operasional -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="form-source" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Info Sumber / Catatan</label>
+                        <input type="text" id="form-source" placeholder="Misal: IG @exodrinks / Tim Marketing" class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                    </div>
+                    <div>
+                        <label for="form-tips" class="block text-xs font-bold uppercase tracking-wider text-exo-primary mb-1.5">Tips Operasional / Lalu Lintas</label>
+                        <input type="text" id="form-tips" placeholder="Misal: Loading booth pukul 08.00 WITA" class="w-full px-3.5 py-2.5 rounded-xl border border-exo-muted bg-exo-tint/50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-exo-primary/25 focus:border-exo-primary">
+                    </div>
+                </div>
+
+                <!-- Highlight Checkbox -->
+                <div class="flex items-center gap-2.5 pt-1">
+                    <input type="checkbox" id="form-highlight" class="w-4 h-4 accent-[#3B0944] rounded cursor-pointer">
+                    <label for="form-highlight" class="text-xs font-semibold text-exo-dark cursor-pointer">Tandai sebagai Event Prioritas / Sorotan Utama</label>
+                </div>
+
+                <!-- Tombol Aksi Form -->
+                <div class="pt-4 border-t border-exo-soft flex items-center justify-end gap-2.5">
+                    <button type="button" onclick="closeFormModal()" class="px-4 py-2.5 rounded-xl border border-exo-muted hover:bg-exo-tint text-exo-dark font-semibold transition cursor-pointer">
+                        Batal
+                    </button>
+                    <button type="submit" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-exo-primary hover:bg-exo-dark text-white font-bold shadow-md transition cursor-pointer">
+                        <i data-lucide="save" class="w-4 h-4 text-exo-muted"></i>
+                        <span>Simpan Event</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL KONFIRMASI KUSTOM (HAPUS EVENT / RESET DEFAULT - PENGGANTI confirm()) -->
+    <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-exo-dark/75 backdrop-blur-sm no-print">
+        <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-exo-muted overflow-hidden p-6 text-center space-y-4">
+            <div class="w-12 h-12 rounded-full bg-exo-soft text-exo-primary flex items-center justify-center mx-auto">
+                <i data-lucide="alert-circle" class="w-6 h-6"></i>
+            </div>
+            <div>
+                <h3 id="confirm-title" class="font-serif text-xl font-bold text-exo-dark">Konfirmasi Tindakan</h3>
+                <p id="confirm-message" class="text-sm text-slate-600 mt-1.5 leading-relaxed">Apakah Anda yakin ingin melanjutkan?</p>
+            </div>
+            <div class="flex items-center justify-center gap-3 pt-2">
+                <button onclick="closeConfirmModal()" class="flex-1 px-4 py-2.5 rounded-xl border border-exo-muted hover:bg-exo-tint text-exo-dark text-sm font-semibold transition cursor-pointer">
+                    Batal
+                </button>
+                <button id="confirm-yes-btn" onclick="executeConfirmedAction()" class="flex-1 px-4 py-2.5 rounded-xl bg-exo-primary hover:bg-exo-dark text-white text-sm font-bold shadow-sm transition cursor-pointer">
+                    Ya, Lanjutkan
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const STORAGE_KEY = 'exo_bali_events_2026_2027_v1';
+
+        // DATABASE DEFAULT LENGKAP EVENT BALI (DESEMBER 2026 – DESEMBER 2027)
+        const DEFAULT_BALI_EVENTS = [
+            // === DESEMBER 2026 ===
+            {
+                id: 'angkara-2026',
+                period: 'des-2026',
+                periodLabel: 'Desember 2026 (Akhir Tahun & Nataru)',
+                dateDisplay: '12 Des 2026',
+                day: 'Sabtu',
+                gcalStart: '20261212',
+                gcalEnd: '20261213',
+                title: 'Angkara 2026',
+                location: 'Lapangan Niti Mandala Renon, Denpasar',
+                region: 'denpasar',
+                category: 'musik',
+                categoryLabel: 'Konser & Musik',
+                status: 'Terkonfirmasi',
+                source: 'IG @angkara.wicwakarma',
+                description: 'Festival musik akhir tahun dengan line-up musisi papan atas seperti Tulus, Reality Club, dan penampil lainnya. Informasi resmi & tiket diupdate via IG @angkara.wicwakarma.',
+                tips: 'Area Renon diperkirakan padat sejak sore hari. Gunakan transportasi online atau parkir di kantong parkir sekitar Puputan Renon.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'sounium-fest-3',
+                period: 'des-2026',
+                periodLabel: 'Desember 2026 (Akhir Tahun & Nataru)',
+                dateDisplay: '17 Des 2026',
+                day: 'Kamis',
+                gcalStart: '20261217',
+                gcalEnd: '20261218',
+                title: 'Sounium Fest Vol. 3',
+                location: 'Lapangan Lagoon, Nusa Dua, Badung',
+                region: 'badung',
+                category: 'musik',
+                categoryLabel: 'Konser & Musik',
+                status: 'Terkonfirmasi',
+                source: 'IG @souniumfest',
+                description: 'Konser musik menampilkan Mahalini, Perunggu, serta musisi tanah air lainnya di kawasan wisata ITDC Nusa Dua. Update resmi via IG @souniumfest.',
+                tips: 'Akses masuk melalui gerbang ITDC Nusa Dua. Disarankan datang lebih awal untuk penukaran e-ticket.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'rds-island-2026',
+                period: 'des-2026',
+                periodLabel: 'Desember 2026 (Akhir Tahun & Nataru)',
+                dateDisplay: '18–19 Des 2026',
+                day: 'Jumat–Sabtu',
+                gcalStart: '20261218',
+                gcalEnd: '20261220',
+                title: 'RDS Island Festival',
+                location: 'Lapangan Niti Mandala, Denpasar',
+                region: 'denpasar',
+                category: 'musik',
+                categoryLabel: 'Konser & Musik',
+                status: 'Terjadwal',
+                source: 'Rilis Promotor Lokal',
+                description: 'Festival musik dan hiburan akhir tahun selama dua hari penuh di jantung kota Denpasar.',
+                tips: 'Siapkan jas hujan/ponco karena bulan Desember memasuki musim penghujan di Bali.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'pandawa-beach-fest-2026',
+                period: 'des-2026',
+                periodLabel: 'Desember 2026 (Akhir Tahun & Nataru)',
+                dateDisplay: '25 Des 2026',
+                day: 'Jumat',
+                gcalStart: '20261225',
+                gcalEnd: '20261226',
+                title: 'Pandawa Beach Festival 2026',
+                location: 'Pantai Pandawa, Kutuh, Kuta Selatan, Badung',
+                region: 'badung',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Desa Adat Kutuh',
+                description: 'Perayaan pesisir bertepatan dengan Hari Natal yang menghadirkan parade budaya Bali, atraksi pantai, hiburan musik, dan bazar UMKM lokal.',
+                tips: 'Waktu terbaik berkunjung mulai pukul 15.00 WITA hingga matahari terbenam di tebing kapur Pandawa.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'denfest-19',
+                period: 'des-2026',
+                periodLabel: 'Desember 2026 (Akhir Tahun & Nataru)',
+                dateDisplay: '28–31 Des 2026',
+                day: 'Senin–Kamis',
+                gcalStart: '20261228',
+                gcalEnd: '20270101',
+                title: 'Denpasar Festival (Denfest) ke-19',
+                location: 'Kawasan Patung Catur Muka & Lapangan Puputan Badung, Denpasar',
+                region: 'denpasar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terkonfirmasi',
+                source: 'Pemkot Denpasar',
+                description: 'Mengusung tema "Tata Titi - Merajut Harmoni". Menampilkan pameran kuliner heritage, parade budaya kolosal, instalasi seni, dan panggung musik kota.',
+                tips: 'Diberlakukan pengalihan arus lalu lintas di sekitar Titik Nol Kilometer Denpasar (Jalan Veteran, Surapati, & Gajah Mada).',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'nye-2027',
+                period: 'des-2026',
+                periodLabel: 'Desember 2026 (Akhir Tahun & Nataru)',
+                dateDisplay: '31 Des 2026',
+                day: 'Kamis',
+                gcalStart: '20261231',
+                gcalEnd: '20270101',
+                title: 'Perayaan Malam Tahun Baru 2027 (NYE)',
+                location: 'GWK Cultural Park (Ungasan), Atlas Beach Club & Café del Mar (Canggu)',
+                region: 'badung',
+                category: 'musik',
+                categoryLabel: 'Konser & Musik',
+                status: 'Terkonfirmasi',
+                source: 'GWK, Atlas & Café del Mar',
+                description: 'Puncak pergantian tahun: GWK Bali Countdown 2027 (konser musik & musical laser/fireworks show), Atlas NYE (menampilkan Quavo), dan Café del Mar Bali (Fredo, Tion Wayne, dll.).',
+                tips: 'Kepadatan ekstrem di jalur Uluwatu dan Canggu mulai pukul 17.00 WITA. Gunakan sepeda motor atau pesan akomodasi dekat lokasi acara.',
+                highlight: true,
+                highlightTag: 'Puncak Nataru',
+                isCustom: false,
+                isEdited: false
+            },
+
+            // === JANUARI – MARET 2027 ===
+            {
+                id: 'siat-yeh-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '1 Jan 2027',
+                day: 'Jumat',
+                gcalStart: '20270101',
+                gcalEnd: '20270102',
+                title: 'Festival Air Suwat (Siat Yeh)',
+                location: 'Desa Suwat, Gianyar',
+                region: 'gianyar',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terjadwal',
+                source: 'Desa Adat Suwat',
+                description: 'Tradisi perang air sakral pembuka tahun baru setelah persembahyangan bersama warga desa sebagai simbol penyucian diri dan alam semesta.',
+                tips: 'Bawa pakaian ganti dan pelindung kamera tahan air jika ingin menyaksikan langsung di tengah keramaian warga.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'galungan-1-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '13 Jan 2027',
+                day: 'Rabu',
+                gcalStart: '20270113',
+                gcalEnd: '20270114',
+                title: 'Hari Raya Galungan (Siklus I)',
+                location: 'Seluruh Bali',
+                region: 'seluruh-bali',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Saka Bali',
+                description: 'Hari raya keagamaan utama umat Hindu Bali merayakan kemenangan Dharma melawan Adharma. Ribuan penjor bambu menghiasi seluruh jalan desa di Bali.',
+                tips: 'Beberapa warung lokal dan toko milik warga Bali tutup untuk bersembahyang. Objek wisata utama tetap buka.',
+                highlight: true,
+                highlightTag: 'Hari Raya Besar',
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'kuningan-mekotek-1-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '23 Jan 2027',
+                day: 'Sabtu',
+                gcalStart: '20270123',
+                gcalEnd: '20270124',
+                title: 'Hari Raya Kuningan & Tradisi Mekotek',
+                location: 'Seluruh Bali & Desa Munggu, Mengwi, Badung',
+                region: 'badung',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Saka Bali & Desa Munggu',
+                description: 'Rangkaian akhir perayaan Galungan. Di Desa Munggu digelar tradisi sakral Mekotek menggunakan ratusan tombak kayu pulet yang diadu membentuk piramida.',
+                tips: 'Upacara persembahyangan Kuningan dilakukan pada pagi hari sebelum pukul 12.00 WITA. Mekotek dimulai siang/sore hari.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'ngerebong-1-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '31 Jan 2027',
+                day: 'Minggu',
+                gcalStart: '20270131',
+                gcalEnd: '20270201',
+                title: 'Tradisi Sakral Ngerebong',
+                location: 'Pura Agung Petilan, Kesiman, Denpasar Timur',
+                region: 'denpasar',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Desa Adat Kesiman',
+                description: 'Ritual sakral setiap 8 hari setelah Kuningan (Redite Pon Medangsia) yang diwarnai prosesi tajen, tarian sakral, dan fenomena kerauhan (trance).',
+                tips: 'Wajib mengenakan pakaian adat Bali (kamen & selendang) dan menjaga ketenangan selama prosesi berlangsung.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'imlek-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '6 Feb 2027',
+                day: 'Sabtu',
+                gcalStart: '20270206',
+                gcalEnd: '20270207',
+                title: 'Perayaan Tahun Baru Imlek',
+                location: 'Kawasan Kintamani (Pura Ulun Danu Batur), Kuta & Denpasar',
+                region: 'bangli',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Nasional & Komunitas Tionghoa Bali',
+                description: 'Akulturasi harmonis budaya Tionghoa-Bali yang menampilkan atraksi Barongsai, festival lampion, dan persembahyangan di klenteng bersejarah.',
+                tips: 'Kunjungi Vihara Dharmayana Kuta atau kawasan Jalan Gajah Mada Denpasar untuk melihat kemeriahan budaya.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'melasti-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '4–6 Mar 2027',
+                day: 'Kamis–Sabtu',
+                gcalStart: '20270304',
+                gcalEnd: '20270307',
+                title: 'Upacara Melasti Menjelang Nyepi',
+                location: 'Pantai-pantai di seluruh Bali (Kuta, Sanur, Tanah Lot, Petitenget, dll.)',
+                region: 'seluruh-bali',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'PHDI Bali',
+                description: 'Prosesi penyucian pratima dan sarana upacara persembahyangan ke sumber air suci (laut/danau) oleh ribuan umat berpakaian serba putih.',
+                tips: 'Jalan menuju pantai utama akan mengalami penutupan sementara saat iring-iringan prosesi melintas. Hormati iring-iringan upacara.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'kasanga-festival-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '5–7 Mar 2027',
+                day: 'Jumat–Minggu',
+                gcalStart: '20270305',
+                gcalEnd: '20270308',
+                title: 'Kasanga Festival',
+                location: 'Kawasan Catur Muka / Lapangan Puputan Denpasar',
+                region: 'denpasar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Pemkot Denpasar & Pasikian Yowana',
+                description: 'Kompetisi dan pameran mahakarya Ogoh-Ogoh terbaik dari sekaa teruna-teruni (pemuda) se-Kota Denpasar sebelum malam Pengerupukan.',
+                tips: 'Sangat fotogenik di malam hari dengan tata cahaya khusus. Datang menggunakan sepeda motor untuk kemudahan parkir.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'pengerupukan-ogoh-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '7 Mar 2027',
+                day: 'Minggu',
+                gcalStart: '20270307',
+                gcalEnd: '20270308',
+                title: 'Pengerupukan & Pawai Ogoh-Ogoh',
+                location: 'Seluruh Desa Adat di Bali',
+                region: 'seluruh-bali',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Saka Bali',
+                description: 'Parade patung raksasa Ogoh-Ogoh diiringi gamelan baleganjur mulai pukul 18.00 WITA hingga malam hari sebagai simbol menetralisir sifat negatif (Bhuta Kala).',
+                tips: 'Hampir seluruh jalan utama di Bali ditutup sejak pukul 17.00 WITA. Pastikan sudah kembali ke hotel sebelum tengah malam.',
+                highlight: true,
+                highlightTag: 'Jalan Ditutup Sore',
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'nyepi-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '8 Mar 2027',
+                day: 'Senin',
+                gcalStart: '20270308',
+                gcalEnd: '20270309',
+                title: 'Hari Suci Nyepi (Tahun Baru Saka 1949)',
+                location: 'Seluruh Bali',
+                region: 'seluruh-bali',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'SKB Nasional & Pemprov Bali',
+                description: 'PULAU TUTUP TOTAL 24 JAM (pukul 06.00 WITA s/d 06.00 WITA keesokan harinya). Bandara I Gusti Ngurah Rai, pelabuhan, jalan raya, dan lampu malam dipadamkan total.',
+                tips: 'Wisatawan wajib berada di dalam area hotel/penginapan selama 24 jam penuh. Siapkan kebutuhan logistik sehari sebelumnya.',
+                highlight: true,
+                highlightTag: 'PULAU TUTUP 24 JAM',
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'omed-omedan-2027',
+                period: 'q1-2027',
+                periodLabel: 'Januari – Maret 2027',
+                dateDisplay: '9 Mar 2027',
+                day: 'Selasa',
+                gcalStart: '20270309',
+                gcalEnd: '20270310',
+                title: 'Ngembak Geni & Tradisi Omed-Omedan',
+                location: 'Banjar Kaja, Sesetan, Denpasar Selatan',
+                region: 'denpasar',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Banjar Kaja Sesetan',
+                description: 'Tradisi warisan budaya takbenda berupa ciuman massal penuh sukacita oleh pemuda-pemudi Banjar Kaja Sesetan yang disiram air pada hari Ngembak Geni (sehari pasca-Nyepi).',
+                tips: 'Acara dimulai siang hari sekitar pukul 13.00 WITA. Bandara dan aktivitas wisata Bali kembali normal mulai pukul 06.00 WITA.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+
+            // === APRIL – JUNI 2027 ===
+            {
+                id: 'day-zero-bali-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '13–18 Apr 2027',
+                day: 'Selasa–Minggu',
+                gcalStart: '20270413',
+                gcalEnd: '20270419',
+                title: 'Day Zero Week & Day Zero Bali 2027',
+                location: 'GWK Cultural Park & berbagai venue di Bali',
+                region: 'badung',
+                category: 'musik',
+                categoryLabel: 'Konser & Musik',
+                status: 'Terkonfirmasi',
+                source: 'Day Zero Official',
+                description: 'Festival musik elektronik berskala internasional yang diprakarsai Damian Lazarus, memadukan musik elektronika dengan mistisisme alam Bali. Puncak acara pada Jumat, 16 April 2027.',
+                tips: 'Amankan tiket early-bird dan akomodasi di area Jimbaran/Ungasan lebih awal.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'balispirit-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '22–25 Apr 2027',
+                day: 'Kamis–Minggu',
+                gcalStart: '20270422',
+                gcalEnd: '20270426',
+                title: 'BaliSpirit Festival 2027',
+                location: 'Ubud, Gianyar',
+                region: 'gianyar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terkonfirmasi',
+                source: 'BaliSpirit Official',
+                description: 'Festival yoga, wellness, tari, dan musik dunia terbesar di Asia yang dihadiri ribuan praktisi kebugaran dan seniman dari puluhan negara.',
+                tips: 'Tersedia tiket harian maupun full-pass untuk kelas yoga siang hari serta konser musik dunia di malam hari.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'festival-semarapura-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '28 Apr – 1 Mei 2027',
+                day: 'Rabu–Sabtu',
+                gcalStart: '20270428',
+                gcalEnd: '20270502',
+                title: 'Festival Semarapura',
+                location: 'Monumen Puputan Klungkung, Semarapura',
+                region: 'klungkung',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Pemkab Klungkung',
+                description: 'Festival seni budaya tahunan Kabupaten Klungkung yang menampilkan tari kolosal, kerajinan endek, kuliner khas, dan pameran UMKM.',
+                tips: 'Dapat dikombinasikan dengan kunjungan ke Kertha Gosa yang berada tepat di seberang lokasi acara.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'ubud-food-fest-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '21–23 Mei 2027',
+                day: 'Jumat–Minggu',
+                gcalStart: '20270521',
+                gcalEnd: '20270524',
+                title: 'Ubud Food Festival (UFF)',
+                location: 'Taman Kuliner Ubud, Gianyar',
+                region: 'gianyar',
+                category: 'olahraga-kuliner',
+                categoryLabel: 'Olahraga, Kuliner & Film',
+                status: 'Terjadwal',
+                source: 'Yayasan Mudra Swari Saraswati',
+                description: 'Festival gastronomi terkemuka Nusantara yang menghadirkan demo masak chef ternama, bazar kuliner artisan, diskusi pangan, dan tur kuliner Ubud.',
+                tips: 'Area Taman Kuliner Ubud terbuka gratis untuk bazar makanan; sesi demo masak utama memerlukan tiket festival.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'saraswati-pagerwesi-1-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '29 Mei & 2 Jun 2027',
+                day: 'Sabtu & Rabu',
+                gcalStart: '20270529',
+                gcalEnd: '20270603',
+                title: 'Hari Raya Saraswati & Pagerwesi',
+                location: 'Seluruh Bali',
+                region: 'seluruh-bali',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Saka Bali',
+                description: 'Hari Raya Saraswati (29 Mei) memuliakan turunnya ilmu pengetahuan, dilanjutkan Banyu Pinaruh (30 Mei) dan Hari Raya Pagerwesi (2 Juni) untuk penguatan spiritual.',
+                tips: 'Pada pagi hari Banyu Pinaruh (Minggu, 30 Mei), pantai-pantai di Bali ramai oleh umat yang melakukan ritual melukat/penyucian diri.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'ubud-open-studios-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '4–6 Jun 2027',
+                day: 'Jumat–Minggu',
+                gcalStart: '20270604',
+                gcalEnd: '20270607',
+                title: 'Ubud Open Studios',
+                location: 'Berbagai studio seni di kawasan Ubud',
+                region: 'gianyar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Komunitas Seni Ubud',
+                description: 'Kesempatan langka mengunjungi langsung ruang kerja pelukis, pematung, perajin keramik, dan seniman kontemporer ternama di Ubud.',
+                tips: 'Unduh peta rute studio resmi dari penyelenggara untuk menyusun rute kunjungan antar-desa di Ubud.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'pkb-xlix-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '19 Jun – 17 Jul 2027',
+                day: 'Sabtu–Sabtu (1 Bulan)',
+                gcalStart: '20270619',
+                gcalEnd: '20270718',
+                title: 'Pesta Kesenian Bali (PKB) XLIX',
+                location: 'Taman Budaya Art Center & Monumen Bajra Sandhi, Denpasar',
+                region: 'denpasar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Disbud Provinsi Bali',
+                description: 'Pesta seni budaya terbesar dan terlama di Bali selama sebulan penuh: pawai budaya pembukaan, parade gong kebyar, sendratari kolosal, dan pameran kerajinan IKM.',
+                tips: 'Hampir seluruh pertunjukan di Art Center Denpasar gratis untuk umum. Jadwal harian dirilis menjelang pembukaan.',
+                highlight: true,
+                highlightTag: 'Festival Terbesar Bali',
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'perang-pandan-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '22–24 Jun 2027',
+                day: 'Selasa–Kamis',
+                gcalStart: '20270622',
+                gcalEnd: '20270625',
+                title: 'Festival Budaya Tenganan (Perang Pandan / Mekare-kare)',
+                location: 'Desa Adat Tenganan Pegringsingan, Karangasem',
+                region: 'karangasem',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terjadwal',
+                source: 'Desa Adat Tenganan',
+                description: 'Ritual pertarungan persaudaraan menggunakan daun pandan berduri dan perisai rotan oleh pemuda desa Bali Aga sebagai penghormatan kepada Dewa Indra.',
+                tips: 'Wajib mengenakan kain kamen & selendang saat memasuki desa adat. Acara utama berlangsung siang hingga sore hari.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'festival-jatiluwih-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '25–27 Jun 2027',
+                day: 'Jumat–Minggu',
+                gcalStart: '20270625',
+                gcalEnd: '20270628',
+                title: 'Festival Budaya Jatiluwih',
+                location: 'Terasering Sawah Jatiluwih, Penebel, Tabanan',
+                region: 'tabanan',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'DTW Jatiluwih',
+                description: 'Pertunjukan seni tari, musik tradisional, dan ekowisata di tengah lanskap sawah terasering warisan budaya dunia Subak UNESCO.',
+                tips: 'Suhu udara sejuk di kaki Gunung Batukaru; disarankan berangkat pagi hari dari Bali Selatan (perjalanan ±1,5–2 jam).',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'festival-ulun-danu-2027',
+                period: 'q2-2027',
+                periodLabel: 'April – Juni 2027',
+                dateDisplay: '29 Jun – 2 Jul 2027',
+                day: 'Selasa–Jumat',
+                gcalStart: '20270629',
+                gcalEnd: '20270703',
+                title: 'Festival Danau Ulun Danu Beratan',
+                location: 'Kawasan Pura Ulun Danu Beratan, Bedugul, Tabanan',
+                region: 'tabanan',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'DTW Ulun Danu Beratan',
+                description: 'Parade budaya pegunungan, pertunjukan musik tradisional, dan pameran bunga/hortikultura unggulan dataran tinggi Bedugul.',
+                tips: 'Bawa jaket hangat karena kawasan Bedugul sering berkabut pada sore hari.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+
+            // === JULI – SEPTEMBER 2027 ===
+            {
+                id: 'penglipuran-fest-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '8–12 Jul 2027',
+                day: 'Kamis–Senin',
+                gcalStart: '20270708',
+                gcalEnd: '20270713',
+                title: 'Penglipuran Village Festival',
+                location: 'Desa Adat Penglipuran, Kubu, Bangli',
+                region: 'bangli',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Desa Wisata Penglipuran',
+                description: 'Parade busana adat Bali, atraksi seni budaya, kuliner tradisional loloh cemcem, serta lomba pelestarian lingkungan di salah satu desa terbersih di dunia.',
+                tips: 'Datang lebih pagi untuk menghindari antrean kendaraan di jalur masuk kawasan desa wisata Penglipuran.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'layang-layang-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '23–25 Jul 2027',
+                day: 'Jumat–Minggu',
+                gcalStart: '20270723',
+                gcalEnd: '20270726',
+                title: 'Festival Layang-Layang Bali (Rare Angon)',
+                location: 'Pantai Padanggalak, Sanur, Denpasar',
+                region: 'denpasar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Pelangi Bali',
+                description: 'Kompetisi ratusan layang-layang tradisional raksasa khas Bali (Bebean, Janggan dengan ekor puluhan meter, dan Pecukan) yang diterbangkan dengan iringan baleganjur.',
+                tips: 'Gunakan topi dan tabir surya; pemandangan langit paling spektakuler pada pukul 11.00–16.00 WITA saat angin muson bertiup kencang.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'galungan-2-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '11 Agu 2027',
+                day: 'Rabu',
+                gcalStart: '20270811',
+                gcalEnd: '20270812',
+                title: 'Hari Raya Galungan (Siklus II)',
+                location: 'Seluruh Bali',
+                region: 'seluruh-bali',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Saka Bali',
+                description: 'Perayaan Hari Raya Galungan kedua di tahun 2027 (setiap 210 hari kalender Pawukon Bali). Seluruh jalan desa kembali dihiasi deretan penjor.',
+                tips: 'Suasana pedesaan Bali sangat kental dengan tradisi ngelawang barong oleh anak-anak di jalanan desa.',
+                highlight: true,
+                highlightTag: 'Hari Raya Besar',
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'uvjf-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '13–14 Agu 2027',
+                day: 'Jumat–Sabtu',
+                gcalStart: '20270813',
+                gcalEnd: '20270815',
+                title: 'Ubud Village Jazz Festival (UVJF)',
+                location: 'Sthala Ubud / ARMA Museum, Ubud, Gianyar',
+                region: 'gianyar',
+                category: 'musik',
+                categoryLabel: 'Konser & Musik',
+                status: 'Terjadwal',
+                source: 'UVJF Official',
+                description: 'Festival musik jazz berskala internasional yang intim dengan panggung terbuka bernuansa alam Ubud, menampilkan musisi jazz dunia dan Indonesia.',
+                tips: 'Festival ini mengusung konsep ramah lingkungan; tersedia shuttle bus dari titik parkir pusat Ubud.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'hut-ri-82-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '17 Agu 2027',
+                day: 'Selasa',
+                gcalStart: '20270817',
+                gcalEnd: '20270818',
+                title: 'HUT Kemerdekaan RI ke-82',
+                location: 'Seluruh Bali (Lapangan Puputan & tiap Kabupaten)',
+                region: 'seluruh-bali',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Nasional',
+                description: 'Upacara bendera kenegaraan, lomba rakyat tradisional di banjar-banjar, serta pawai karnaval kemerdekaan di setiap kabupaten/kota di Bali.',
+                tips: 'Banyak komunitas peselancar di Pantai Kuta dan Canggu juga menggelar upacara bendera di tengah laut.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'kuningan-mekotek-2-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '21 Agu 2027',
+                day: 'Sabtu',
+                gcalStart: '20270821',
+                gcalEnd: '20270822',
+                title: 'Hari Raya Kuningan & Mekotek (Siklus II)',
+                location: 'Seluruh Bali & Desa Munggu, Badung',
+                region: 'badung',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Saka Bali',
+                description: 'Puncak rangkaian Hari Raya Galungan siklus kedua yang disertai pelaksanaan tradisi sakral Mekotek di Desa Munggu.',
+                tips: 'Persembahyangan umat berlangsung pagi hari hingga pukul 12.00 WITA.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'maybank-marathon-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '22 Agu 2027 (Estimasi)',
+                day: 'Minggu',
+                gcalStart: '20270822',
+                gcalEnd: '20270823',
+                title: 'Maybank Marathon Bali 2027',
+                location: 'Bali United Training Center, Pantai Purnama, Gianyar',
+                region: 'gianyar',
+                category: 'olahraga-kuliner',
+                categoryLabel: 'Olahraga, Kuliner & Film',
+                status: 'Estimasi',
+                source: 'Maybank Marathon Official',
+                description: 'Ajang lari maraton bergengsi berlabel World Athletics Elite Label dengan rute pedesaan Bali yang indah. (Jadwal tanggal pasti menunggu rilis resmi penyelenggara).',
+                tips: 'Penutupan jalur Bypass Ida Bagus Mantra dan sejumlah ruas jalan Gianyar sejak dini hari hingga pukul 12.00 WITA.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'ngerebong-2-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '29 Agu 2027',
+                day: 'Minggu',
+                gcalStart: '20270829',
+                gcalEnd: '20270830',
+                title: 'Tradisi Sakral Ngerebong (Siklus II)',
+                location: 'Pura Agung Petilan, Kesiman, Denpasar',
+                region: 'denpasar',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Desa Adat Kesiman',
+                description: 'Upacara ritual sakral 8 hari pasca-Kuningan siklus kedua di Pura Agung Petilan Kesiman.',
+                tips: 'Harap mematuhi area batas penonton yang diarahkan oleh pecalang desa adat setempat.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'minikino-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '10–17 Sep 2027',
+                day: 'Jumat–Jumat',
+                gcalStart: '20270910',
+                gcalEnd: '20270918',
+                title: 'Minikino Film Week (MFW)',
+                location: 'Denpasar, Sanur & Ubud',
+                region: 'denpasar',
+                category: 'olahraga-kuliner',
+                categoryLabel: 'Olahraga, Kuliner & Film',
+                status: 'Terjadwal',
+                source: 'Minikino Official',
+                description: 'Festival film pendek internasional tahunan Bali yang menayangkan ratusan film pendek kurasi dari berbagai negara serta forum diskusi sineas.',
+                tips: 'Pemutaran film tersebar di berbagai ruang kreatif, bioskop mikro, dan layar tancap komunitas.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'nyepi-segara-2027',
+                period: 'q3-2027',
+                periodLabel: 'Juli – September 2027',
+                dateDisplay: '15 Sep 2027',
+                day: 'Rabu',
+                gcalStart: '20270915',
+                gcalEnd: '20270916',
+                title: 'Nyepi Segara (Nyepi Laut Nusa Penida)',
+                location: 'Nusa Penida, Nusa Lembongan & Nusa Ceningan (Klungkung)',
+                region: 'klungkung',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Desa Adat Nusa Penida',
+                description: 'PENUTUPAN TOTAL AKTIVITAS LAUT & PELABUHAN PENYEBERANGAN selama 24 jam di gugusan Kepulauan Nusa Penida. Tidak ada fast boat dari/ke Sanur, Kusamba, atau Padangbai.',
+                tips: 'Aktivitas darat di dalam pulau tetap berjalan, namun seluruh aktivitas pantai, diving, snorkeling, dan penyeberangan laut dihentikan total.',
+                highlight: true,
+                highlightTag: 'LAUT & BOAT TUTUP',
+                isCustom: false,
+                isEdited: false
+            },
+
+            // === OKTOBER – DESEMBER 2027 ===
+            {
+                id: 'uwrf-2027',
+                period: 'q4-2027',
+                periodLabel: 'Oktober – Desember 2027',
+                dateDisplay: '20–24 Okt 2027',
+                day: 'Rabu–Minggu',
+                gcalStart: '20271020',
+                gcalEnd: '20271025',
+                title: 'Ubud Writers & Readers Festival (UWRF)',
+                location: 'Taman Baca & berbagai venue di Ubud, Gianyar',
+                region: 'gianyar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terkonfirmasi',
+                source: 'UWRF Official',
+                description: 'Festival sastra, pemikiran, dan literasi terbesar di Asia Tenggara yang mempertemukan penulis, jurnalis, dan seniman internasional (Sudah terkonfirmasi resmi).',
+                tips: 'Pesan tiket Main Program lebih awal karena sejumlah panel diskusi tokoh internasional sering terjual habis.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'sanfest-2027',
+                period: 'q4-2027',
+                periodLabel: 'Oktober – Desember 2027',
+                dateDisplay: 'Oktober 2027 (TBA)',
+                day: 'Menunggu Rilis Resmi',
+                gcalStart: '20271015',
+                gcalEnd: '20271018',
+                title: 'Sanur Village Festival (Sanfest)',
+                location: 'Kawasan Pantai Matahari Terbit / Mertasari, Sanur, Denpasar',
+                region: 'denpasar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Estimasi',
+                source: 'Yayasan Pembangunan Sanur',
+                description: 'Festival pesisir ikonik tahunan Sanur yang memadukan bazar kuliner, konser musik tepi pantai, olahraga air, parade jukung, dan kampanye lingkungan.',
+                tips: 'Sangat ramah keluarga; waktu kunjungan terbaik mulai pukul 16.00 WITA hingga malam hari.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'pemuteran-bay-fest-2027',
+                period: 'q4-2027',
+                periodLabel: 'Oktober – Desember 2027',
+                dateDisplay: 'November 2027 (TBA)',
+                day: 'Menunggu Rilis Resmi',
+                gcalStart: '20271112',
+                gcalEnd: '20271115',
+                title: 'Pemuteran Bay Festival',
+                location: 'Teluk Pemuteran, Gerokgak, Buleleng (Bali Utara)',
+                region: 'buleleng',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Estimasi',
+                source: 'Pokdarwis Pemuteran',
+                description: 'Festival ekowisata dan konservasi terumbu karang Biorock terbesar di Bali Utara yang disertai pertunjukan seni pesisir dan budaya Buleleng.',
+                tips: 'Cocok dipadukan dengan wisata snorkeling/diving di Pulau Menjangan yang berjarak ±20 menit dari Pemuteran.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'saraswati-pagerwesi-2-2027',
+                period: 'q4-2027',
+                periodLabel: 'Oktober – Desember 2027',
+                dateDisplay: '25 & 29 Des 2027',
+                day: 'Sabtu & Rabu',
+                gcalStart: '20271225',
+                gcalEnd: '20271230',
+                title: 'Hari Raya Saraswati & Pagerwesi (Akhir Tahun)',
+                location: 'Seluruh Bali',
+                region: 'seluruh-bali',
+                category: 'sakral',
+                categoryLabel: 'Hari Raya & Tradisi Sakral',
+                status: 'Terkonfirmasi',
+                source: 'Kalender Saka Bali',
+                description: 'Hari Raya Saraswati (25 Desember) dan Hari Raya Pagerwesi (29 Desember) yang jatuh berdekatan dengan libur akhir tahun di Bali.',
+                tips: 'Saksikan tradisi melukat massal di pantai pada Minggu pagi, 26 Desember 2027 (Banyu Pinaruh).',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'denfest-20-2027',
+                period: 'q4-2027',
+                periodLabel: 'Oktober – Desember 2027',
+                dateDisplay: '28–31 Des 2027 (Tahunan)',
+                day: 'Selasa–Jumat',
+                gcalStart: '20271228',
+                gcalEnd: '20280101',
+                title: 'Denpasar Festival (Denfest) ke-20',
+                location: 'Kawasan Catur Muka & Lapangan Puputan Badung, Denpasar',
+                region: 'denpasar',
+                category: 'budaya',
+                categoryLabel: 'Festival Budaya & Seni',
+                status: 'Terjadwal',
+                source: 'Pemkot Denpasar',
+                description: 'Edisi spesial ke-20 agenda rutin tahunan Pemerintah Kota Denpasar menyambut akhir tahun dengan pesta kuliner, seni budaya, dan kreativitas anak muda.',
+                tips: 'Kunjungi area kuliner heritage untuk mencicipi hidangan legendaris khas Denpasar.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            },
+            {
+                id: 'nye-2028',
+                period: 'q4-2027',
+                periodLabel: 'Oktober – Desember 2027',
+                dateDisplay: '31 Des 2027',
+                day: 'Jumat',
+                gcalStart: '20271231',
+                gcalEnd: '20280101',
+                title: 'Malam Pergantian Tahun 2028',
+                location: 'GWK Cultural Park, Kuta, Seminyak, Canggu & Nusa Dua',
+                region: 'badung',
+                category: 'musik',
+                categoryLabel: 'Konser & Musik',
+                status: 'Terjadwal',
+                source: 'Kalender Pariwisata Bali',
+                description: 'Pesta kembang api spektakuler dan konser musik akhir tahun di berbagai beach club ternama, kawasan resort Nusa Dua, dan taman budaya GWK.',
+                tips: 'Rencanakan reservasi meja atau tiket konser jauh hari mengingat puncak musim liburan tahun baru.',
+                highlight: false,
+                isCustom: false,
+                isEdited: false
+            }
+        ];
+
+        const PERIOD_LABELS = {
+            'des-2026': 'Desember 2026 (Akhir Tahun & Nataru)',
+            'q1-2027': 'Januari – Maret 2027',
+            'q2-2027': 'April – Juni 2027',
+            'q3-2027': 'Juli – September 2027',
+            'q4-2027': 'Oktober – Desember 2027'
+        };
+
+        const CATEGORY_LABELS = {
+            budaya: 'Festival Budaya & Seni',
+            musik: 'Konser & Musik',
+            sakral: 'Hari Raya & Tradisi Sakral',
+            'olahraga-kuliner': 'Olahraga, Kuliner & Film',
+            internal: 'Event Internal & Promo'
+        };
+
+        // DATA AKTIF (DIMUAT DARI LOCALSTORAGE ATAU DEFAULT)
+        let BALI_EVENTS = [];
+
+        // STATE APLIKASI
+        let state = {
+            period: 'all',
+            category: 'all',
+            region: 'all',
+            search: '',
+            viewMode: 'grid', // 'grid' | 'table'
+            editMode: false,  // toggle mode edit pada kartu/tabel
+            selectedEvent: null,
+            pendingConfirm: null // { type: 'delete' | 'reset', id?: string }
+        };
+
+        // KONFIGURASI BADGE KATEGORI (SKEMA WARNA UNGU MONOKROMATIK EXO DRINKS)
+        const CATEGORY_STYLES = {
+            budaya: {
+                bg: 'bg-exo-soft text-exo-primary border-exo-muted',
+                dot: 'bg-exo-primary',
+                icon: 'landmark'
+            },
+            musik: {
+                bg: 'bg-exo-primary text-white border-exo-primary',
+                dot: 'bg-white',
+                icon: 'music'
+            },
+            sakral: {
+                bg: 'bg-exo-medium text-white border-exo-medium',
+                dot: 'bg-exo-muted',
+                icon: 'flame'
+            },
+            'olahraga-kuliner': {
+                bg: 'bg-exo-tint text-exo-dark border-exo-muted',
+                dot: 'bg-exo-light',
+                icon: 'utensils'
+            },
+            internal: {
+                bg: 'bg-exo-dark text-exo-muted border-exo-medium',
+                dot: 'bg-exo-muted',
+                icon: 'sparkles'
+            }
+        };
+
+        // MUAT & SIMPAN DATA LOCALSTORAGE
+        function loadEventsFromStorage() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        BALI_EVENTS = parsed;
+                        return;
+                    }
+                }
+            } catch (err) {
+                console.warn('Gagal membaca localStorage, menggunakan data default:', err);
+            }
+            BALI_EVENTS = JSON.parse(JSON.stringify(DEFAULT_BALI_EVENTS));
+        }
+
+        function saveEventsToStorage() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(BALI_EVENTS));
+            } catch (err) {
+                showToast('Gagal menyimpan ke penyimpanan browser.');
+            }
+            updateHeaderStats();
+        }
+
+        function updateHeaderStats() {
+            document.getElementById('stat-total').textContent = BALI_EVENTS.length;
+            const customOrEditedCount = BALI_EVENTS.filter(ev => ev.isCustom || ev.isEdited).length;
+            document.getElementById('stat-custom').textContent = customOrEditedCount;
+        }
+
+        // INISIALISASI SAAT HALAMAN DIMUAT
+        document.addEventListener('DOMContentLoaded', () => {
+            loadEventsFromStorage();
+            updateHeaderStats();
+            setupEventListeners();
+            renderEvents();
+        });
+
+        function setupEventListeners() {
+            // Search Input
+            const searchInput = document.getElementById('search-input');
+            const clearBtn = document.getElementById('clear-search');
+            searchInput.addEventListener('input', (e) => {
+                state.search = e.target.value.trim().toLowerCase();
+                clearBtn.classList.toggle('hidden', state.search === '');
+                renderEvents();
+            });
+
+            // Region Select
+            document.getElementById('region-filter').addEventListener('change', (e) => {
+                state.region = e.target.value;
+                renderEvents();
+            });
+
+            // Period Buttons
+            document.querySelectorAll('.period-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.period-btn').forEach(b => {
+                        b.classList.remove('active', 'bg-exo-primary', 'text-white', 'shadow-sm');
+                        b.classList.add('bg-exo-tint', 'text-exo-dark');
+                    });
+                    btn.classList.add('active', 'bg-exo-primary', 'text-white', 'shadow-sm');
+                    btn.classList.remove('bg-exo-tint', 'text-exo-dark');
+                    state.period = btn.dataset.period;
+                    renderEvents();
+                });
+            });
+
+            // Category Buttons
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.cat-btn').forEach(b => {
+                        b.classList.remove('active', 'bg-exo-medium', 'text-white', 'shadow-sm');
+                        b.classList.add('bg-exo-tint', 'text-exo-dark');
+                    });
+                    btn.classList.add('active', 'bg-exo-medium', 'text-white', 'shadow-sm');
+                    btn.classList.remove('bg-exo-tint', 'text-exo-dark');
+                    state.category = btn.dataset.category;
+                    renderEvents();
+                });
+            });
+
+            // Tutup modal dengan tombol Escape
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeEventModal();
+                    closeFormModal();
+                    closeConfirmModal();
+                }
+            });
+        }
+
+        // TOGGLE MODE EDIT PADA KARTU & TABEL
+        function toggleEditMode() {
+            state.editMode = !state.editMode;
+            const btn = document.getElementById('btn-toggle-edit-mode');
+            const label = document.getElementById('edit-mode-label');
+
+            if (state.editMode) {
+                btn.classList.remove('bg-exo-tint', 'text-exo-primary');
+                btn.classList.add('bg-exo-medium', 'text-white', 'shadow-sm');
+                label.textContent = 'Mode Edit: Aktif';
+                showToast('Mode Edit aktif — klik ikon pensil/hapus pada kartu atau tabel.');
+            } else {
+                btn.classList.add('bg-exo-tint', 'text-exo-primary');
+                btn.classList.remove('bg-exo-medium', 'text-white', 'shadow-sm');
+                label.textContent = 'Mode Edit: Nonaktif';
+            }
+            renderEvents();
+        }
+
+        // FILTER DATA
+        function getFilteredEvents() {
+            return BALI_EVENTS.filter(ev => {
+                const matchPeriod = state.period === 'all' || ev.period === state.period;
+                const matchCategory = state.category === 'all' || ev.category === state.category;
+                const matchRegion = state.region === 'all' || ev.region === state.region;
+                const matchSearch = state.search === '' || 
+                    ev.title.toLowerCase().includes(state.search) ||
+                    ev.location.toLowerCase().includes(state.search) ||
+                    ev.description.toLowerCase().includes(state.search) ||
+                    ev.dateDisplay.toLowerCase().includes(state.search) ||
+                    ev.day.toLowerCase().includes(state.search);
+
+                return matchPeriod && matchCategory && matchRegion && matchSearch;
+            });
+        }
+
+        // RENDER UTAMA
+        function renderEvents() {
+            const filtered = getFilteredEvents();
+            document.getElementById('result-count').textContent = filtered.length;
+
+            const emptyState = document.getElementById('empty-state');
+            const gridContainer = document.getElementById('grid-container');
+            const tableContainer = document.getElementById('table-container');
+
+            if (filtered.length === 0) {
+                emptyState.classList.remove('hidden');
+                gridContainer.classList.add('hidden');
+                tableContainer.classList.add('hidden');
+                lucide.createIcons();
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+
+            if (state.viewMode === 'grid') {
+                gridContainer.classList.remove('hidden');
+                tableContainer.classList.add('hidden');
+                renderGridView(filtered);
+            } else {
+                gridContainer.classList.add('hidden');
+                tableContainer.classList.remove('hidden');
+                renderTableView(filtered);
+            }
+
+            lucide.createIcons();
+        }
+
+        // RENDER GRID VIEW (DIKELOMPOKKAN PER PERIODE)
+        function renderGridView(events) {
+            const container = document.getElementById('grid-container');
+            
+            // Kelompokkan berdasarkan periodLabel
+            const groups = [];
+            const groupMap = {};
+            events.forEach(ev => {
+                if (!groupMap[ev.period]) {
+                    groupMap[ev.period] = {
+                        period: ev.period,
+                        label: ev.periodLabel,
+                        items: []
+                    };
+                    groups.push(groupMap[ev.period]);
+                }
+                groupMap[ev.period].items.push(ev);
+            });
+
+            container.innerHTML = groups.map(group => `
+                <section class="space-y-4">
+                    <div class="flex items-center justify-between border-b-2 border-exo-primary/20 pb-2.5">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-3 h-3 rounded-sm rotate-45 bg-exo-primary inline-block"></span>
+                            <h2 class="font-serif text-xl sm:text-2xl font-bold text-exo-primary">${group.label}</h2>
+                        </div>
+                        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-exo-soft text-exo-primary border border-exo-muted">
+                            ${group.items.length} Agenda
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        ${group.items.map(ev => createEventCardHTML(ev)).join('')}
+                    </div>
+                </section>
+            `).join('');
+        }
+
+        function createEventCardHTML(ev) {
+            const catStyle = CATEGORY_STYLES[ev.category] || CATEGORY_STYLES.budaya;
+            const isCritical = ev.id === 'nyepi-2027' || ev.id === 'nyepi-segara-2027';
+            const cardBorder = isCritical 
+                ? 'border-exo-primary ring-2 ring-exo-primary/20 bg-gradient-to-b from-exo-soft/80 to-white' 
+                : (ev.highlight ? 'border-exo-medium bg-white' : 'border-exo-muted/80 bg-white');
+
+            const customBadge = ev.isCustom
+                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wide bg-exo-soft text-exo-primary border border-exo-muted">Custom</span>`
+                : (ev.isEdited ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wide bg-exo-soft text-exo-primary border border-exo-muted">Diedit</span>` : '');
+
+            const editToolbar = state.editMode ? `
+                <div class="px-4 py-2 bg-exo-primary text-white flex items-center justify-between gap-2 text-xs no-print" onclick="event.stopPropagation()">
+                    <span class="font-semibold text-exo-muted flex items-center gap-1.5">
+                        <i data-lucide="sliders" class="w-3.5 h-3.5"></i> Kelola Agenda
+                    </span>
+                    <div class="flex items-center gap-1.5">
+                        <button onclick="openFormModal('${ev.id}')" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white text-exo-primary hover:bg-exo-soft font-bold transition cursor-pointer">
+                            <i data-lucide="pencil" class="w-3 h-3"></i> Edit
+                        </button>
+                        <button onclick="openConfirmModal('delete', '${ev.id}')" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-exo-medium hover:bg-exo-light border border-white/25 text-white font-semibold transition cursor-pointer">
+                            <i data-lucide="trash-2" class="w-3 h-3"></i> Hapus
+                        </button>
+                    </div>
+                </div>
+            ` : '';
+
+            return `
+                <article onclick="openEventModal('${ev.id}')" class="event-card cursor-pointer rounded-2xl border ${cardBorder} shadow-sm hover:shadow-xl flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        ${editToolbar}
+                        <!-- Top Date & Status Bar -->
+                        <div class="px-5 pt-5 pb-3 flex items-start justify-between gap-2">
+                            <div>
+                                <div class="inline-flex items-center gap-1.5 text-xs font-bold text-exo-primary bg-exo-tint border border-exo-muted px-2.5 py-1 rounded-lg">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5 text-exo-medium"></i>
+                                    <span>${ev.dateDisplay}</span>
+                                </div>
+                                <div class="text-xs font-medium text-slate-500 mt-1.5 pl-0.5">${ev.day}</div>
+                            </div>
+
+                            <div class="flex flex-col items-end gap-1 shrink-0">
+                                ${ev.highlightTag ? `
+                                    <span class="px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wide ${isCritical ? 'bg-exo-primary text-white' : 'bg-exo-soft text-exo-primary border border-exo-muted'}">
+                                        ${ev.highlightTag}
+                                    </span>
+                                ` : ''}
+                                ${customBadge}
+                            </div>
+                        </div>
+
+                        <!-- Event Title & Location -->
+                        <div class="px-5 pb-4">
+                            <h3 class="font-bold text-base sm:text-lg text-exo-dark group-hover:text-exo-primary transition leading-snug">
+                                ${ev.title}
+                            </h3>
+                            <div class="flex items-start gap-1.5 text-xs font-medium text-slate-600 mt-2">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-exo-medium shrink-0 mt-0.5"></i>
+                                <span class="line-clamp-2">${ev.location}</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-3 line-clamp-3 leading-relaxed">
+                                ${ev.description}
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card Footer -->
+                    <div class="px-5 py-3 bg-exo-tint/70 border-t border-exo-soft flex items-center justify-between gap-2">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-semibold border ${catStyle.bg}">
+                            <span class="w-1.5 h-1.5 rounded-full ${catStyle.dot}"></span>
+                            ${ev.categoryLabel}
+                        </span>
+                        <span class="text-xs font-bold text-exo-primary group-hover:translate-x-0.5 transition inline-flex items-center gap-1">
+                            Detail <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </span>
+                    </div>
+                </article>
+            `;
+        }
+
+        // RENDER TABLE VIEW
+        function renderTableView(events) {
+            const tbody = document.getElementById('table-body');
+            tbody.innerHTML = events.map(ev => {
+                const catStyle = CATEGORY_STYLES[ev.category] || CATEGORY_STYLES.budaya;
+                const isCritical = ev.id === 'nyepi-2027' || ev.id === 'nyepi-segara-2027';
+                const rowClass = isCritical ? 'bg-exo-soft/80 hover:bg-exo-soft' : 'hover:bg-exo-tint/80';
+                const customTag = ev.isCustom
+                    ? `<span class="inline-block mt-1 ml-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase bg-exo-soft text-exo-primary border border-exo-muted">Custom</span>`
+                    : (ev.isEdited ? `<span class="inline-block mt-1 ml-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase bg-exo-soft text-exo-primary border border-exo-muted">Diedit</span>` : '');
+
+                return `
+                    <tr class="${rowClass} transition cursor-pointer" onclick="openEventModal('${ev.id}')">
+                        <td class="py-3.5 px-4 font-bold text-exo-primary align-top whitespace-nowrap">
+                            ${ev.dateDisplay}
+                        </td>
+                        <td class="py-3.5 px-4 text-slate-600 align-top">
+                            ${ev.day}
+                        </td>
+                        <td class="py-3.5 px-4 align-top">
+                            <div class="font-bold text-exo-dark">${ev.title}</div>
+                            ${ev.highlightTag ? `<span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase ${isCritical ? 'bg-exo-primary text-white' : 'bg-exo-soft text-exo-primary border border-exo-muted'}">${ev.highlightTag}</span>` : ''}
+                            ${customTag}
+                        </td>
+                        <td class="py-3.5 px-4 text-slate-700 align-top text-xs sm:text-sm">
+                            ${ev.location}
+                        </td>
+                        <td class="py-3.5 px-4 align-top">
+                            <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-semibold border ${catStyle.bg} mb-1">
+                                ${ev.categoryLabel}
+                            </span>
+                            <p class="text-xs text-slate-600 leading-relaxed">${ev.description}</p>
+                        </td>
+                        <td class="py-3.5 px-4 text-center align-top no-print" onclick="event.stopPropagation()">
+                            <div class="inline-flex items-center justify-center gap-1">
+                                <button onclick="openFormModal('${ev.id}')" class="p-1.5 rounded-lg bg-exo-soft hover:bg-exo-primary text-exo-primary hover:text-white transition cursor-pointer" title="Edit Event">
+                                    <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                                </button>
+                                <button onclick="openConfirmModal('delete', '${ev.id}')" class="p-1.5 rounded-lg bg-exo-tint hover:bg-exo-medium text-exo-medium hover:text-white transition cursor-pointer" title="Hapus Event">
+                                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // GANTI MODE TAMPILAN
+        function setViewMode(mode) {
+            state.viewMode = mode;
+            const btnGrid = document.getElementById('btn-view-grid');
+            const btnTable = document.getElementById('btn-view-table');
+
+            if (mode === 'grid') {
+                btnGrid.classList.add('bg-exo-primary', 'text-white', 'shadow-sm');
+                btnGrid.classList.remove('text-exo-dark/70');
+                btnTable.classList.remove('bg-exo-primary', 'text-white', 'shadow-sm');
+                btnTable.classList.add('text-exo-dark/70');
+            } else {
+                btnTable.classList.add('bg-exo-primary', 'text-white', 'shadow-sm');
+                btnTable.classList.remove('text-exo-dark/70');
+                btnGrid.classList.remove('bg-exo-primary', 'text-white', 'shadow-sm');
+                btnGrid.classList.add('text-exo-dark/70');
+            }
+            renderEvents();
+        }
+
+        // PRINT MODE OTOMATIS KE TABEL AGAR RAPI DI KERTAS A4
+        function handlePrintSchedule() {
+            const prevMode = state.viewMode;
+            if (prevMode !== 'table') {
+                setViewMode('table');
+            }
+            setTimeout(() => {
+                window.print();
+            }, 150);
+        }
+
+        // QUICK FILTER DARI BANNER PERINGATAN
+        function quickFilterHighlight(keyword) {
+            resetAllFilters();
+            const searchInput = document.getElementById('search-input');
+            searchInput.value = keyword;
+            state.search = keyword.toLowerCase();
+            document.getElementById('clear-search').classList.remove('hidden');
+            renderEvents();
+            document.getElementById('grid-container').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function clearSearch() {
+            const searchInput = document.getElementById('search-input');
+            searchInput.value = '';
+            state.search = '';
+            document.getElementById('clear-search').classList.add('hidden');
+            renderEvents();
+        }
+
+        function resetAllFilters() {
+            state.period = 'all';
+            state.category = 'all';
+            state.region = 'all';
+            state.search = '';
+
+            document.getElementById('search-input').value = '';
+            document.getElementById('clear-search').classList.add('hidden');
+            document.getElementById('region-filter').value = 'all';
+
+            document.querySelectorAll('.period-btn').forEach(b => {
+                b.classList.remove('active', 'bg-exo-primary', 'text-white', 'shadow-sm');
+                b.classList.add('bg-exo-tint', 'text-exo-dark');
+            });
+            const allPeriodBtn = document.querySelector('.period-btn[data-period="all"]');
+            allPeriodBtn.classList.add('active', 'bg-exo-primary', 'text-white', 'shadow-sm');
+            allPeriodBtn.classList.remove('bg-exo-tint', 'text-exo-dark');
+
+            document.querySelectorAll('.cat-btn').forEach(b => {
+                b.classList.remove('active', 'bg-exo-medium', 'text-white', 'shadow-sm');
+                b.classList.add('bg-exo-tint', 'text-exo-dark');
+            });
+            const allCatBtn = document.querySelector('.cat-btn[data-category="all"]');
+            allCatBtn.classList.add('active', 'bg-exo-medium', 'text-white', 'shadow-sm');
+            allCatBtn.classList.remove('bg-exo-tint', 'text-exo-dark');
+
+            renderEvents();
+        }
+
+        // MODAL DETAIL EVENT
+        function openEventModal(id) {
+            const ev = BALI_EVENTS.find(item => item.id === id);
+            if (!ev) return;
+
+            state.selectedEvent = ev;
+            document.getElementById('modal-title').textContent = ev.title;
+            document.getElementById('modal-date').textContent = ev.dateDisplay;
+            document.getElementById('modal-day').textContent = ev.day;
+            document.getElementById('modal-location').textContent = ev.location;
+            document.getElementById('modal-desc').textContent = ev.description;
+            document.getElementById('modal-tips').textContent = ev.tips || 'Pastikan memeriksa info terbaru dari penyelenggara sebelum keberangkatan.';
+            document.getElementById('modal-category-badge').textContent = ev.categoryLabel;
+            document.getElementById('modal-status-badge').textContent = ev.status || 'Terjadwal';
+
+            const alertBadge = document.getElementById('modal-alert-badge');
+            if (ev.highlightTag) {
+                alertBadge.textContent = ev.highlightTag;
+                alertBadge.classList.remove('hidden');
+            } else {
+                alertBadge.classList.add('hidden');
+            }
+
+            const customBadge = document.getElementById('modal-custom-badge');
+            if (ev.isCustom || ev.isEdited) {
+                customBadge.textContent = ev.isCustom ? 'Event Custom' : 'Telah Diedit';
+                customBadge.classList.remove('hidden');
+            } else {
+                customBadge.classList.add('hidden');
+            }
+
+            const sourceBox = document.getElementById('modal-source-box');
+            if (ev.source) {
+                document.getElementById('modal-source').textContent = ev.source;
+                sourceBox.classList.remove('hidden');
+            } else {
+                sourceBox.classList.add('hidden');
+            }
+
+            // Generate Link Google Calendar
+            const gcalTitle = encodeURIComponent(ev.title + ' - Bali');
+            const gcalDetails = encodeURIComponent(`${ev.description}\n\nTips: ${ev.tips || '-'}`);
+            const gcalLocation = encodeURIComponent(ev.location);
+            const startStr = ev.gcalStart || '20270101';
+            const endStr = ev.gcalEnd || startStr;
+            const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${gcalTitle}&dates=${startStr}/${endStr}&details=${gcalDetails}&location=${gcalLocation}`;
+            document.getElementById('modal-gcal-link').href = gcalUrl;
+
+            const modal = document.getElementById('event-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function editCurrentFromDetail() {
+            if (!state.selectedEvent) return;
+            const id = state.selectedEvent.id;
+            closeEventModal();
+            openFormModal(id);
+        }
+
+        function deleteCurrentFromDetail() {
+            if (!state.selectedEvent) return;
+            const id = state.selectedEvent.id;
+            closeEventModal();
+            openConfirmModal('delete', id);
+        }
+
+        function closeEventModal() {
+            const modal = document.getElementById('event-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function closeModalOnBackdrop(e) {
+            if (e.target.id === 'event-modal') {
+                closeEventModal();
+            }
+        }
+
+        // SALIN INFO EVENT KE CLIPBOARD (MENGGUNAKAN execCommand SESUAI STANDAR IFRAME)
+        function copyCurrentEvent() {
+            const ev = state.selectedEvent;
+            if (!ev) return;
+
+            const textToCopy = `📅 ${ev.title}\n🗓️ ${ev.day}, ${ev.dateDisplay}\n📍 ${ev.location}\nℹ️ ${ev.description}`;
+            const textarea = document.createElement('textarea');
+            textarea.value = textToCopy;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+
+            try {
+                document.execCommand('copy');
+                showToast('Detail event berhasil disalin ke clipboard!');
+            } catch (err) {
+                showToast('Gagal menyalin teks.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // === TOOLS TAMBAH & EDIT EVENT MANDIRI (CRUD + JSON BACKUP) ===
+        function yyyymmddToInputDate(str) {
+            if (!str || str.length !== 8) return '';
+            return `${str.slice(0, 4)}-${str.slice(4, 6)}-${str.slice(6, 8)}`;
+        }
+
+        function inputDateToYyyymmdd(str) {
+            if (!str) return '';
+            return str.replace(/-/g, '');
+        }
+
+        function openFormModal(editId = null) {
+            const form = document.getElementById('event-form');
+            form.reset();
+
+            if (editId) {
+                const ev = BALI_EVENTS.find(item => item.id === editId);
+                if (!ev) return;
+
+                document.getElementById('form-modal-title').textContent = 'Edit Event Kalender';
+                document.getElementById('form-event-id').value = ev.id;
+                document.getElementById('form-title').value = ev.title;
+                document.getElementById('form-period').value = ev.period;
+                document.getElementById('form-status').value = ev.status || 'Terjadwal';
+                document.getElementById('form-date-display').value = ev.dateDisplay;
+                document.getElementById('form-day').value = ev.day;
+                document.getElementById('form-gcal-start').value = yyyymmddToInputDate(ev.gcalStart);
+                document.getElementById('form-gcal-end').value = yyyymmddToInputDate(ev.gcalEnd);
+                document.getElementById('form-category').value = ev.category;
+                document.getElementById('form-region').value = ev.region;
+                document.getElementById('form-location').value = ev.location;
+                document.getElementById('form-desc').value = ev.description;
+                document.getElementById('form-source').value = ev.source || '';
+                document.getElementById('form-tips').value = ev.tips || '';
+                document.getElementById('form-highlight').checked = Boolean(ev.highlight);
+            } else {
+                document.getElementById('form-modal-title').textContent = 'Tambah Event Baru';
+                document.getElementById('form-event-id').value = '';
+                document.getElementById('form-status').value = 'Custom';
+                document.getElementById('form-category').value = 'internal';
+            }
+
+            const modal = document.getElementById('form-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeFormModal() {
+            const modal = document.getElementById('form-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function closeFormModalOnBackdrop(e) {
+            if (e.target.id === 'form-modal') {
+                closeFormModal();
+            }
+        }
+
+        function saveEventForm(e) {
+            e.preventDefault();
+            const existingId = document.getElementById('form-event-id').value;
+            const period = document.getElementById('form-period').value;
+            const category = document.getElementById('form-category').value;
+            const gcalStartRaw = inputDateToYyyymmdd(document.getElementById('form-gcal-start').value);
+            const gcalEndRaw = inputDateToYyyymmdd(document.getElementById('form-gcal-end').value);
+            const isHighlight = document.getElementById('form-highlight').checked;
+
+            const payload = {
+                id: existingId || ('custom-event-' + Date.now()),
+                period: period,
+                periodLabel: PERIOD_LABELS[period] || 'Lainnya',
+                dateDisplay: document.getElementById('form-date-display').value.trim(),
+                day: document.getElementById('form-day').value.trim(),
+                gcalStart: gcalStartRaw || '20270101',
+                gcalEnd: gcalEndRaw || gcalStartRaw || '20270102',
+                title: document.getElementById('form-title').value.trim(),
+                location: document.getElementById('form-location').value.trim(),
+                region: document.getElementById('form-region').value,
+                category: category,
+                categoryLabel: CATEGORY_LABELS[category] || 'Event Internal & Promo',
+                status: document.getElementById('form-status').value,
+                source: document.getElementById('form-source').value.trim(),
+                description: document.getElementById('form-desc').value.trim(),
+                tips: document.getElementById('form-tips').value.trim() || 'Sesuaikan jadwal keberangkatan dengan kondisi lalu lintas lokal.',
+                highlight: isHighlight
+            };
+
+            if (existingId) {
+                const idx = BALI_EVENTS.findIndex(item => item.id === existingId);
+                if (idx !== -1) {
+                    const prev = BALI_EVENTS[idx];
+                    BALI_EVENTS[idx] = {
+                        ...prev,
+                        ...payload,
+                        highlightTag: isHighlight ? (prev.highlightTag || 'Sorotan') : undefined,
+                        isCustom: prev.isCustom,
+                        isEdited: !prev.isCustom
+                    };
+                    showToast('Perubahan event berhasil disimpan!');
+                }
+            } else {
+                BALI_EVENTS.unshift({
+                    ...payload,
+                    highlightTag: isHighlight ? 'Sorotan' : undefined,
+                    isCustom: true,
+                    isEdited: false
+                });
+                showToast('Event baru berhasil ditambahkan ke kalender!');
+            }
+
+            saveEventsToStorage();
+            closeFormModal();
+            renderEvents();
+        }
+
+        // MODAL KONFIRMASI HAPUS & RESET
+        function openConfirmModal(type, id = null) {
+            state.pendingConfirm = { type, id };
+            const titleEl = document.getElementById('confirm-title');
+            const msgEl = document.getElementById('confirm-message');
+            const yesBtn = document.getElementById('confirm-yes-btn');
+
+            if (type === 'delete') {
+                const ev = BALI_EVENTS.find(item => item.id === id);
+                titleEl.textContent = 'Hapus Event Ini?';
+                msgEl.textContent = `Agenda "${ev ? ev.title : ''}" akan dihapus dari daftar kalender Anda.`;
+                yesBtn.textContent = 'Ya, Hapus Event';
+            } else if (type === 'reset') {
+                titleEl.textContent = 'Reset ke Jadwal Default?';
+                msgEl.textContent = 'Semua event tambahan dan perubahan manual Anda akan dihapus dan dikembalikan ke data bawaan awal.';
+                yesBtn.textContent = 'Ya, Reset Semua';
+            }
+
+            const modal = document.getElementById('confirm-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closeConfirmModal() {
+            const modal = document.getElementById('confirm-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            state.pendingConfirm = null;
+        }
+
+        function executeConfirmedAction() {
+            if (!state.pendingConfirm) return;
+            const { type, id } = state.pendingConfirm;
+
+            if (type === 'delete' && id) {
+                BALI_EVENTS = BALI_EVENTS.filter(item => item.id !== id);
+                saveEventsToStorage();
+                renderEvents();
+                showToast('Event telah dihapus.');
+            } else if (type === 'reset') {
+                localStorage.removeItem(STORAGE_KEY);
+                BALI_EVENTS = JSON.parse(JSON.stringify(DEFAULT_BALI_EVENTS));
+                saveEventsToStorage();
+                renderEvents();
+                showToast('Kalender berhasil di-reset ke jadwal default.');
+            }
+            closeConfirmModal();
+        }
+
+        // EKSPOR & IMPOR JSON
+        function exportEventsJSON() {
+            const dataStr = JSON.stringify(BALI_EVENTS, null, 2);
+            const blob = new Blob([dataStr], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `exo-drinks-kalender-bali-2026-2027.json`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('File backup JSON berhasil diunduh!');
+        }
+
+        function importEventsJSON(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    const imported = JSON.parse(e.target.result);
+                    if (!Array.isArray(imported) || imported.length === 0) {
+                        throw new Error('Format JSON tidak valid');
+                    }
+                    BALI_EVENTS = imported;
+                    saveEventsToStorage();
+                    renderEvents();
+                    showToast(`Berhasil mengimpor ${imported.length} agenda event!`);
+                } catch (err) {
+                    showToast('Gagal mengimpor file JSON. Pastikan format sesuai.');
+                }
+                event.target.value = '';
+            };
+            reader.readAsText(file);
+        }
+    </script>
+</body>
+</html>
